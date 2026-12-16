@@ -1,0 +1,21 @@
+category,delivery_status,purchase_record_count,returned_flag_record_count,returned_flag_rate_pct,records_with_returned_delivery_status,status_vs_return_flag_mismatch_count,average_shipping_time_days,average_recorded_final_price
+Beauty,Delayed,58491,0,0.00,0,0,3.15,1884.34
+Beauty,Delivered,58861,0,0.00,0,0,3.13,1887.05
+Beauty,In Transit,58542,0,0.00,0,0,3.13,1889.15
+Beauty,Returned,23433,23433,100.00,23433,0,3.40,1880.52
+Clothing,Delayed,59080,0,0.00,0,0,3.13,1646.10
+Clothing,Delivered,58856,0,0.00,0,0,3.13,1646.52
+Clothing,In Transit,58436,0,0.00,0,0,3.13,1648.82
+Clothing,Returned,23452,23452,100.00,23452,0,3.41,1643.40
+Electronics,Delayed,59100,0,0.00,0,0,3.14,32945.21
+Electronics,Delivered,59204,0,0.00,0,0,3.13,33042.73
+Electronics,In Transit,59183,0,0.00,0,0,3.13,32808.11
+Electronics,Returned,22551,22551,100.00,22551,0,3.42,32550.31
+Home,Delayed,59534,0,0.00,0,0,3.14,7629.89
+Home,Delivered,59236,0,0.00,0,0,3.14,7629.40
+Home,In Transit,58877,0,0.00,0,0,3.14,7593.90
+Home,Returned,23275,23275,100.00,23275,0,3.40,7591.78
+Sports,Delayed,58778,0,0.00,0,0,3.14,5618.99
+Sports,Delivered,59077,0,0.00,0,0,3.13,5637.37
+Sports,In Transit,58755,0,0.00,0,0,3.13,5634.03
+Sports,Returned,23279,23279,100.00,23279,0,3.42,5606.33

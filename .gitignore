@@ -1,0 +1,11 @@
+# Raw downloads from kagglehub
+data/raw/*
+!data/raw/.gitkeep
+
+# GitHub rejects files over 100 MB. cleaned.csv from a 1M-row dataset is likely bigger.
+# If yours is under ~90 MB, delete the next line to commit it.
+data/cleaned/cleaned.csv
+
+__pycache__/
+*.pyc
+.DS_Store

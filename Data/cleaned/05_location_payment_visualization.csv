@@ -1,0 +1,61 @@
+location,device,payment_method,purchase_record_count,unique_user_count,average_recorded_final_price,average_shipping_time_days,returned_flag_record_count,returned_flag_rate_pct
+Bangalore,Mobile App,Cash on Delivery,16806,16655,9908.65,3.49,2075,12.35
+Bangalore,Mobile App,Credit Card,16690,16555,10084.57,3.50,2077,12.44
+Bangalore,Mobile App,Debit Card,16555,16411,10186.54,3.50,1915,11.57
+Bangalore,Mobile App,UPI,16957,16792,10031.84,3.50,2082,12.28
+Bangalore,Tablet,Cash on Delivery,16763,16620,9637.32,3.51,2108,12.58
+Bangalore,Tablet,Credit Card,16641,16495,10068.44,3.51,2104,12.64
+Bangalore,Tablet,Debit Card,16491,16350,9852.12,3.50,2036,12.35
+Bangalore,Tablet,UPI,16663,16525,9798.51,3.51,2020,12.12
+Bangalore,Web,Cash on Delivery,16651,16492,9948.29,3.51,1954,11.74
+Bangalore,Web,Credit Card,16978,16829,10065.28,3.48,2057,12.12
+Bangalore,Web,Debit Card,16380,16223,9911.78,3.51,1987,12.13
+Bangalore,Web,UPI,16695,16552,9754.67,3.50,2018,12.09
+Chennai,Mobile App,Cash on Delivery,16805,16669,10075.99,3.49,2022,12.03
+Chennai,Mobile App,Credit Card,16500,16360,9914.30,3.51,1972,11.95
+Chennai,Mobile App,Debit Card,16833,16661,9880.93,3.51,2088,12.40
+Chennai,Mobile App,UPI,16477,16328,9896.23,3.51,1994,12.10
+Chennai,Tablet,Cash on Delivery,16692,16511,9836.06,3.50,2049,12.28
+Chennai,Tablet,Credit Card,16508,16355,9775.56,3.50,2062,12.49
+Chennai,Tablet,Debit Card,16796,16628,9891.47,3.52,2099,12.50
+Chennai,Tablet,UPI,16762,16601,10046.92,3.52,2029,12.10
+Chennai,Web,Cash on Delivery,16794,16631,9881.44,3.50,2023,12.05
+Chennai,Web,Credit Card,16652,16514,9747.46,3.48,2031,12.20
+Chennai,Web,Debit Card,16531,16384,10018.70,3.52,2000,12.10
+Chennai,Web,UPI,16552,16408,9959.28,3.51,2060,12.45
+Delhi,Mobile App,Cash on Delivery,16682,16522,9867.04,2.65,1775,10.64
+Delhi,Mobile App,Credit Card,16948,16775,9807.62,2.67,1786,10.54
+Delhi,Mobile App,Debit Card,16842,16683,10091.55,2.66,1812,10.76
+Delhi,Mobile App,UPI,16785,16623,9844.84,2.66,1758,10.47
+Delhi,Tablet,Cash on Delivery,16750,16587,10005.43,2.66,1798,10.73
+Delhi,Tablet,Credit Card,16533,16389,10000.78,2.66,1718,10.39
+Delhi,Tablet,Debit Card,16615,16454,9806.43,2.68,1826,10.99
+Delhi,Tablet,UPI,16895,16726,10076.65,2.64,1759,10.41
+Delhi,Web,Cash on Delivery,16692,16549,10012.18,2.67,1703,10.20
+Delhi,Web,Credit Card,16622,16474,10118.80,2.66,1811,10.90
+Delhi,Web,Debit Card,16743,16599,10019.04,2.65,1766,10.55
+Delhi,Web,UPI,16542,16378,9993.52,2.68,1760,10.64
+Hyderabad,Mobile App,Cash on Delivery,16489,16335,9875.07,3.50,1993,12.09
+Hyderabad,Mobile App,Credit Card,16782,16654,9763.01,3.49,2119,12.63
+Hyderabad,Mobile App,Debit Card,16445,16299,9894.47,3.48,1990,12.10
+Hyderabad,Mobile App,UPI,16368,16213,10022.58,3.48,2015,12.31
+Hyderabad,Tablet,Cash on Delivery,16786,16637,9869.49,3.47,2066,12.31
+Hyderabad,Tablet,Credit Card,16609,16464,9966.54,3.50,2013,12.12
+Hyderabad,Tablet,Debit Card,16629,16483,10033.78,3.50,2048,12.32
+Hyderabad,Tablet,UPI,16621,16450,9736.46,3.50,1997,12.01
+Hyderabad,Web,Cash on Delivery,16754,16585,9998.77,3.50,2007,11.98
+Hyderabad,Web,Credit Card,16732,16564,10142.69,3.53,2063,12.33
+Hyderabad,Web,Debit Card,16490,16337,9947.30,3.50,2031,12.32
+Hyderabad,Web,UPI,16600,16444,9848.46,3.48,2038,12.28
+Mumbai,Mobile App,Cash on Delivery,16591,16434,10028.98,2.67,1741,10.49
+Mumbai,Mobile App,Credit Card,16660,16494,10080.29,2.66,1829,10.98
+Mumbai,Mobile App,Debit Card,16773,16619,9766.72,2.67,1857,11.07
+Mumbai,Mobile App,UPI,16649,16482,9939.99,2.68,1799,10.81
+Mumbai,Tablet,Cash on Delivery,16448,16311,10091.46,2.68,1791,10.89
+Mumbai,Tablet,Credit Card,16640,16478,9917.19,2.66,1779,10.69
+Mumbai,Tablet,Debit Card,16535,16366,9949.35,2.67,1725,10.43
+Mumbai,Tablet,UPI,16689,16538,9901.06,2.67,1830,10.97
+Mumbai,Web,Cash on Delivery,16685,16532,9853.52,2.68,1795,10.76
+Mumbai,Web,Credit Card,16829,16670,9881.35,2.67,1749,10.39
+Mumbai,Web,Debit Card,16679,16530,10106.49,2.67,1787,10.71
+Mumbai,Web,UPI,16696,16565,9902.27,2.65,1794,10.75
